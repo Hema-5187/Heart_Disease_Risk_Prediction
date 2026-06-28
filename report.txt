@@ -1,0 +1,256 @@
+# EXPLORATORY DATA ANALYSIS OF HEART DISEASE DATASET
+
+## 1. Introduction
+
+Heart disease is one of the leading causes of death worldwide. Early identification of risk factors can help healthcare professionals take preventive measures and improve patient outcomes. The objective of this project is to perform Exploratory Data Analysis (EDA) on a heart disease dataset to uncover hidden patterns, identify relationships among variables, and gain insights into factors influencing heart disease.
+
+---
+
+## 2. Objective
+
+The main objectives of this project are:
+
+* To analyze the heart disease dataset using statistical and visual techniques.
+* To identify trends and patterns associated with heart disease.
+* To study relationships among different clinical attributes.
+* To determine the key factors influencing heart disease.
+* To develop analytical thinking and data exploration skills.
+
+---
+
+## 3. Dataset Description
+
+The dataset contains medical information of patients and their heart disease status.
+
+### Dataset Information
+
+* Total Records: 302
+* Total Features: 14
+* Target Variable: HeartDisease
+
+### Features Description
+
+| Feature           | Description                                    |
+| ----------------- | ---------------------------------------------- |
+| Age               | Age of the patient                             |
+| Gender            | Male/Female                                    |
+| ChestPainType     | Type of chest pain                             |
+| RestingBP         | Resting blood pressure                         |
+| Cholesterol       | Cholesterol level                              |
+| FastingBloodSugar | Fasting blood sugar                            |
+| RestingECG        | Resting electrocardiographic results           |
+| MaxHeartRate      | Maximum heart rate achieved                    |
+| ExerciseAngina    | Exercise-induced angina                        |
+| ST_Depression     | ST depression induced by exercise              |
+| ST_Slope          | Slope of peak exercise ST segment              |
+| MajorVessels      | Number of major vessels colored by fluoroscopy |
+| Thalassemia       | Blood disorder indicator                       |
+| HeartDisease      | Presence or absence of heart disease           |
+
+---
+
+## 4. Data Preprocessing
+
+Data preprocessing was performed to improve data quality before analysis.
+
+### Steps Performed
+
+1. Loaded the dataset using Pandas.
+2. Checked for missing values.
+3. Removed duplicate records.
+4. Renamed columns for better readability.
+5. Verified data types and dataset structure.
+
+### Findings
+
+* No missing values were found in the dataset.
+* Duplicate records were successfully removed.
+* The dataset was clean and ready for analysis.
+
+---
+
+## 5. Statistical Summary
+
+Descriptive statistics were generated using the describe() function.
+
+### Observations
+
+* Most patients belong to the age group of 50–65 years.
+* Cholesterol levels show significant variation among patients.
+* Resting blood pressure remains concentrated around its median value.
+* Maximum heart rate values vary considerably across patients.
+
+---
+
+## 6. Exploratory Data Analysis
+
+### 6.1 Heart Disease Distribution
+
+A count plot was used to analyze the distribution of heart disease cases.
+
+#### Findings
+
+* Approximately 54% of patients have heart disease.
+* Approximately 46% of patients do not have heart disease.
+* The dataset is relatively balanced.
+
+#### Insight
+
+A balanced dataset is beneficial for analysis and reduces bias during predictive modeling.
+
+---
+
+### 6.2 Age Distribution Analysis
+
+A histogram was used to examine patient age distribution.
+
+#### Findings
+
+* Most patients fall between 50 and 65 years of age.
+* Fewer records exist for younger individuals.
+
+#### Insight
+
+Heart disease risk appears more prevalent among middle-aged and older adults.
+
+---
+
+### 6.3 Gender Distribution Analysis
+
+A count plot was used to analyze gender distribution.
+
+#### Findings
+
+* Male patients significantly outnumber female patients.
+
+#### Insight
+
+The dataset contains a larger proportion of male patients, indicating possible gender-related patterns in heart disease prevalence.
+
+---
+
+### 6.4 Correlation Analysis
+
+A correlation heatmap was generated to identify relationships among variables.
+
+#### Strong Positive Correlations with Heart Disease
+
+| Feature       | Correlation |
+| ------------- | ----------- |
+| ChestPainType | +0.43       |
+| MaxHeartRate  | +0.42       |
+| ST_Slope      | +0.34       |
+
+#### Strong Negative Correlations with Heart Disease
+
+| Feature        | Correlation |
+| -------------- | ----------- |
+| ExerciseAngina | -0.44       |
+| ST_Depression  | -0.43       |
+| MajorVessels   | -0.41       |
+| Thalassemia    | -0.34       |
+
+#### Insight
+
+Chest Pain Type and Maximum Heart Rate are strongly associated with heart disease, while Exercise Angina, ST Depression, Major Vessels, and Thalassemia also demonstrate significant relationships.
+
+---
+
+### 6.5 Cholesterol Analysis
+
+A boxplot was used to compare cholesterol levels across heart disease classes.
+
+#### Findings
+
+* Cholesterol values overlap significantly between both groups.
+* Several outliers were observed.
+
+#### Insight
+
+Cholesterol alone is not a strong indicator of heart disease within this dataset.
+
+---
+
+### 6.6 Resting Blood Pressure Analysis
+
+A boxplot was used to study blood pressure distribution.
+
+#### Findings
+
+* Blood pressure distributions are similar for both classes.
+* Considerable overlap exists between groups.
+
+#### Insight
+
+Resting blood pressure has limited discriminatory power when considered independently.
+
+---
+
+### 6.7 Maximum Heart Rate Analysis
+
+A boxplot was used to analyze maximum heart rate.
+
+#### Findings
+
+* Patients with heart disease generally exhibit higher maximum heart rates.
+* Clear variation exists between classes.
+
+#### Insight
+
+Maximum heart rate is one of the most influential features associated with heart disease.
+
+---
+
+### 6.8 Pairplot Analysis
+
+Pairwise relationships among major variables were analyzed.
+
+#### Findings
+
+* Age and Maximum Heart Rate show a negative relationship.
+* Cholesterol displays weak separation between classes.
+* Resting Blood Pressure shows substantial overlap.
+* Maximum Heart Rate provides better distinction between heart disease classes.
+
+#### Insight
+
+No single feature perfectly separates the classes. Multiple clinical variables collectively contribute to heart disease prediction.
+
+---
+
+## 7. Key Findings
+
+1. Most patients are aged between 50 and 65 years.
+2. Male patients are more prevalent in the dataset.
+3. Chest Pain Type and Maximum Heart Rate are strongly associated with heart disease.
+4. Exercise Angina, ST Depression, and Major Vessels significantly influence heart disease outcomes.
+5. Cholesterol and Resting Blood Pressure show weaker independent relationships.
+6. Heart disease prediction requires the combined effect of multiple clinical variables.
+
+---
+
+## 8. Conclusion
+
+The Exploratory Data Analysis successfully identified important trends, patterns, and relationships within the heart disease dataset. The analysis revealed that Chest Pain Type, Maximum Heart Rate, Exercise Angina, ST Depression, and Major Vessels are among the most influential factors associated with heart disease.
+
+Visualizations and statistical summaries provided valuable insights into patient characteristics and disease patterns. The findings from this analysis establish a strong foundation for future predictive modeling and healthcare analytics applications.
+
+---
+
+## 9. Tools and Technologies Used
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* Jupyter Notebook
+
+---
+
+## 10. Future Scope
+
+* Build machine learning models for heart disease prediction.
+* Develop healthcare dashboards for real-time monitoring.
+* Deploy predictive models using Streamlit or Flask.
+* Incorporate larger healthcare datasets for improved analysis.
